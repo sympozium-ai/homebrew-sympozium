@@ -1,26 +1,26 @@
 class Sympozium < Formula
   desc "Kubernetes-native AI agent orchestration platform CLI"
   homepage "https://github.com/sympozium-ai/sympozium"
-  version "0.13.0"
+  version "0.13.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/sympozium-ai/sympozium/releases/download/v#{version}/sympozium-darwin-arm64.tar.gz"
-      sha256 "a624d618dee17f5ac6552f7e32a258c276322d9d4e0877053ecc834bffe5c7eb"
+      sha256 "9a8875e324630ebb666633bd34966b0ac192610c89ebee9341411f0737677493"
     else
       url "https://github.com/sympozium-ai/sympozium/releases/download/v#{version}/sympozium-darwin-amd64.tar.gz"
-      sha256 "50bd68e45237dcd91a6fbca0c6f4e408b676a132b15a8eca38cc56a509331723"
+      sha256 "f29e249847f57451557397cbbc52c0e86c77418655a0081e4e6e881b968e8d62"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/sympozium-ai/sympozium/releases/download/v#{version}/sympozium-linux-arm64.tar.gz"
-      sha256 "68312e25c00d71e9b9b71d9769ee17e71c6b1feaf7afa9e0b50d9edd65c8e42e"
+      sha256 "8b379c327a230f950f38e4d0f0300b557a6fed4ed25c9f9bab11f52c9ce341eb"
     else
       url "https://github.com/sympozium-ai/sympozium/releases/download/v#{version}/sympozium-linux-amd64.tar.gz"
-      sha256 "84eb839a0eba247f496e25deaadbd290155759597607ad883f3b84663da4b72e"
+      sha256 "afb9b6f13364cc631a826e5fa126f2c155f142d7a6f4ffe4768b8bfee00d3419"
     end
   end
 
